@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/0025-reverse-nodes-in-k-group) |
+| [0147-insertion-sort-list](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/0147-insertion-sort-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Math
 |  |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/0049-group-anagrams) |
+| [0147-insertion-sort-list](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/0147-insertion-sort-list) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/1096-brace-expansion-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shubhjeetsingh585/Leetcode_Daily_Problem_Hijacked/tree/master/1385-find-the-distance-value-between-two-arrays) |
