@@ -12,7 +12,7 @@ class Solution{
         while(low<high){
             long mid=low+(high-low)/2;
             long count=mid/a+mid/b+mid/c-mid/ab-mid/bc-mid/ac+mid/abc;
-            if(count>=n)high=mid;
+            if(count>=n) high=mid;
             else low=mid+1;
         }
         return (int)low;
